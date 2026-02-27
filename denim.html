@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Denim Yemen | The Best Denim in Aden</title>
+    <meta name="description"
+        content="Discover the best denim in Yemen. Explore our Winter 2026 Collection at Denim Aden. High-end fashion for the fashion-forward youth.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Tajawal:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#0a0a0a',
+                        silver: '#c0c0c0',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        arabic: ['Tajawal', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Tajawal:wght@400;700&display=swap');
+
+        :root {
+            --safe-bottom: env(safe-area-inset-bottom, 24px);
+        }
+
+        body {
+            background-color: #0a0a0a;
+            color: #ffffff;
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px) saturate(180%);
+            -webkit-backdrop-filter: blur(12px) saturate(180%);
+            border: none;
+            border-radius: 20px;
+        }
+
+        /* Essential Reset for Seamless Look */
+        * {
+            border-color: transparent !important;
+            outline: none !important;
+        }
+
+        .header-border {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(10, 10, 10, 1));
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(15px);
+            transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- Interactive Navigation Underline --- */
+        nav a:not([href*="wa.me"]) {
+            position: relative;
+            padding-bottom: 4px;
+        }
+
+        nav a:not([href*="wa.me"])::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 1px;
+            background: #ffffff;
+            transition: width 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+            transform: translateX(-50%);
+        }
+
+        nav a:not([href*="wa.me"]):hover::after {
+            width: 100%;
+        }
+
+        /* RTL support for sections with Arabic text */
+        .rtl {
+            direction: rtl;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .lookbook-card {
+            border-radius: 24px;
+            overflow: hidden;
+        }
+
+        .lookbook-card img {
+            transition: transform 1.2s cubic-bezier(0.2, 0, 0.2, 1);
+        }
+
+        .lookbook-card:hover img {
+            transform: scale(1.08);
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #0a0a0a;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #2a2a2a;
+            border-radius: 10px;
+        }
+
+        /* High-End Interactive Size Modal System */
+        .lb-widget-wrapper {
+            position: fixed;
+            inset: 0;
+            z-index: 10000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(15px);
+            transition: all 0.4s ease;
+        }
+
+        .lb-widget-wrapper.active {
+            display: flex;
+        }
+
+        .lb-widget-box {
+            background: rgba(15, 15, 15, 0.95);
+            border: none;
+            border-radius: 24px;
+            width: 100%;
+            max-width: 400px;
+            padding: 32px;
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.8);
+            position: relative;
+            animation: modalFadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        @keyframes modalFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px) scale(0.95);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .lb-widget-form {
+            display: block;
+        }
+
+        .lb-input-group {
+            margin-bottom: 24px;
+        }
+
+        .lb-input-label {
+            display: block;
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: rgba(255, 255, 255, 0.4);
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .lb-input {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.02);
+            border: none;
+            border-radius: 12px;
+            padding: 16px;
+            color: #fff;
+            font-size: 16px;
+            /* Prevents iOS auto-zoom */
+            outline: none;
+            transition: all 0.3s ease;
+        }
+
+        .lb-input:focus {
+            border-color: rgba(255, 255, 255, 0.3);
+            background: rgba(255, 255, 255, 0.04);
+        }
+
+        .lb-calc-btn {
+            width: 100%;
+            background: #fcfcfc;
+            /* Soft off-white */
+            color: #000;
+            border-radius: 12px;
+            padding: 18px;
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            margin-bottom: 24px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .lb-calc-btn:hover {
+            background: #e0e0e0;
+        }
+
+        .lb-calc-btn:active {
+            transform: scale(0.98);
+            /* Haptic simulation */
+        }
+
+        /* Loading Skeleton Animation */
+        .lb-loading-shimmer {
+            height: 60px;
+            background: linear-gradient(90deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+            background-size: 200% 100%;
+            animation: shimmer 1.5s infinite;
+            border-radius: 12px;
+            display: none;
+            margin-top: 20px;
+        }
+
+        @keyframes shimmer {
+            0% {
+                background-position: -200% 0;
+            }
+
+            100% {
+                background-position: 200% 0;
+            }
+        }
+
+        .lb-result-reveal {
+            text-align: center;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            display: none;
+        }
+
+        .lb-result-reveal.active {
+            display: block;
+            animation: fadeInReveal 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .lb-size-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            font-weight: 900;
+            display: block;
+            margin: 12px 0;
+            color: #fff;
+        }
+
+        @keyframes fadeInReveal {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes pulseGlow {
+            0% {
+                text-shadow: 0 0 0 rgba(255, 255, 255, 0);
+            }
+
+            50% {
+                text-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+            }
+
+            100% {
+                text-shadow: 0 0 0 rgba(255, 255, 255, 0);
+            }
+        }
+
+        .lb-size-text.pulse {
+            animation: pulseGlow 2s infinite ease-in-out;
+        }
+
+        /* Isolated Premium Feature Classes */
+        .premium-nav-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            color: #fff;
+            background: transparent;
+            border: none;
+            padding: 4px 8px;
+            cursor: pointer;
+            min-width: 70px;
+        }
+
+        .premium-nav-item:hover {
+            transform: scale(1.1);
+        }
+
+        .premium-nav-item svg {
+            width: 22px;
+            height: 22px;
+            transition: all 0.3s ease;
+        }
+
+        .premium-nav-item:hover svg {
+            filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.5));
+        }
+
+        .premium-label {
+            font-size: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-weight: 700;
+            font-family: 'Tajawal', sans-serif;
+            color: rgba(255, 255, 255, 0.5);
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+
+        .premium-nav-item:hover .premium-label {
+            color: #fff;
+            opacity: 1;
+        }
+
+        #ai-stylist-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 10000;
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(15px);
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        #ai-stylist-overlay.active {
+            display: flex;
+        }
+
+        .isolated-stylist-card {
+            background: rgba(15, 15, 15, 0.95);
+            border: none;
+            color: #fff;
+            width: 100%;
+            max-width: 400px;
+            border-radius: 24px;
+            padding: 32px;
+            position: relative;
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.8);
+        }
+
+        .stylist-step {
+            display: none;
+        }
+
+        .stylist-step.active {
+            display: block;
+            animation: fadeIn 0.4s ease;
+        }
+
+        /* Occasion Cards Style */
+        .occasion-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .occasion-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: none;
+            border-radius: 12px;
+            padding: 24px 16px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .occasion-card:hover {
+            background: rgba(255, 255, 255, 0.06);
+            border-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .occasion-card.selected {
+            background: #fff;
+            border-color: #fff;
+            color: #000;
+        }
+
+        .occasion-card.selected svg {
+            color: #000;
+        }
+
+        .occasion-card svg {
+            color: rgba(255, 255, 255, 0.4);
+            transition: color 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .premium-nav-item {
+                width: 32px;
+                height: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body class="font-sans">
+
+    <!-- Header / Navigation -->
+    <nav
+        class="fixed top-0 w-full z-[110] glass header-border py-3 px-6 md:px-12 flex justify-between items-center h-16">
+        <div class="text-xl md:text-2xl font-bold tracking-[0.2em] text-white">DENIM</div>
+        <div class="flex items-center space-x-2 md:space-x-8">
+            <div class="flex items-center space-x-4 md:space-x-8 mr-2">
+                <button id="open-size-ruler" class="premium-nav-item" title="اعرف مقاسك">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM12 14c-4.418 0-8 2.239-8 5v1"></path>
+                        <path d="M18 4v16M15 4h3M15 8h3M15 12h3M15 16h3M15 20h3"></path>
+                    </svg>
+                    <span class="premium-label">اعرف مقاسك</span>
+                </button>
+                <button id="open-ai-sparkles" class="premium-nav-item" title="اكتشف ستايلك">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path
+                            d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z" />
+                        <circle cx="12" cy="13" r="1" fill="currentColor" stroke="none" />
+                        <path d="M19 3l.5 1 .5-.5-.5-1zM22 6l.5 1 .5-.5-.5-1z" fill="currentColor" stroke="none" />
+                    </svg>
+                    <span class="premium-label">اكتشف ستايلك</span>
+                </button>
+            </div>
+            <div class="hidden md:flex space-x-8 text-[11px] uppercase tracking-[0.2em] items-center">
+                <a href="#hero" class="transition py-2">Home</a>
+                <a href="#lookbook" class="transition py-2">Collections</a>
+                <a href="https://wa.me/967780024407"
+                    class="text-silver border border-silver px-5 py-2 hover:bg-white hover:text-black transition uppercase text-[10px] font-bold rounded-full">Order
+                    Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative h-[100dvh] flex items-center justify-center overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?q=80&w=2000&auto=format&fit=crop"
+            alt="Denim Lifestyle" class="absolute inset-0 w-full h-full object-cover" loading="eager" decoding="async">
+        <div class="absolute inset-0 hero-gradient"></div>
+        <div class="relative z-10 text-center px-6 max-w-lg mx-auto">
+            <h1 class="text-5xl md:text-8xl font-black mb-2 tracking-tighter reveal active leading-[0.9]">
+                DENIM <span class="text-silver">YEMEN</span>
+            </h1>
+            <p class="text-sm md:text-xl mb-4 font-light tracking-wide reveal active rtl opacity-70"
+                style="transition-delay: 150ms;">
+                The Best Denim in Yemen | عدن 📍
+            </p>
+        </div>
+    </section>
+
+    <!-- Brand Values Section -->
+    <section class="py-10 md:py-14 bg-dark px-6 md:px-12">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
+            <div class="text-center p-6 md:p-8 glass reveal">
+                <div class="mb-4 flex justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-silver" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0" />
+                    </svg>
+                </div>
+                <h3 class="text-lg font-bold mb-1">Free Shipping</h3>
+                <p class="text-gray-400 text-xs rtl">شحن مجاني لجميع المحافظات اليمنية</p>
+            </div>
+            <div class="text-center p-6 md:p-8 glass reveal" style="transition-delay: 100ms;">
+                <div class="mb-4 flex justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-silver" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                    </svg>
+                </div>
+                <h3 class="text-lg font-bold mb-1">Premium Quality</h3>
+                <p class="text-gray-400 text-xs rtl">أجود أنواع أقمشة الدنيم الفاخرة</p>
+            </div>
+            <div class="text-center p-6 md:p-8 glass reveal" style="transition-delay: 200ms;">
+                <div class="mb-4 flex justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-silver" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                    </svg>
+                </div>
+                <h3 class="text-lg font-bold mb-1">Winter 2026</h3>
+                <p class="text-gray-400 text-xs rtl">أحدث صيحات الموضة العالمية</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lookbook Section -->
+    <section id="lookbook" class="py-10 md:py-16 bg-dark px-6 md:px-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-8 text-center">
+                <h2 class="text-3xl md:text-5xl font-bold mb-3 tracking-tight uppercase">Lookbook</h2>
+                <div class="w-16 h-1 bg-silver mx-auto"></div>
+            </div>
+            <div class="relative">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+                    <!-- Polo Denim -->
+                    <div
+                        class="lookbook-card relative group overflow-hidden cursor-pointer reveal aspect-[4/5] sm:aspect-auto">
+                        <img src="images/polo.jpg" alt="Polo Denim" class="w-full h-full md:h-[600px] object-cover">
+                        <div
+                            class="absolute inset-0 bg-black bg-opacity-40 flex items-end p-6 md:p-8 transition-opacity duration-300 group-hover:bg-opacity-60">
+                            <div class="w-full">
+                                <span
+                                    class="text-[10px] md:text-xs uppercase tracking-widest text-silver mb-2 block">Category</span>
+                                <h3 class="text-2xl md:text-3xl font-bold mb-4">POLO DENIM</h3>
+                                <div
+                                    class="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-500">
+                                    <a href="https://wa.me/967780024407?text=Hello%20Denim,%20I%20am%20interested%20in%20Polo%20Denim"
+                                        class="inline-block border border-white px-6 py-2 text-[10px] md:text-xs uppercase tracking-widest hover:bg-white hover:text-black transition">Inquire
+                                        Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Formal -->
+                    <div class="lookbook-card relative group overflow-hidden cursor-pointer reveal aspect-[4/5] sm:aspect-auto"
+                        style="transition-delay: 100ms;">
+                        <img src="images/casual.jpg" alt="casual Denim" class="w-full h-full md:h-[600px] object-cover">
+                        <div
+                            class="absolute inset-0 bg-black bg-opacity-40 flex items-end p-6 md:p-8 transition-opacity duration-300 group-hover:bg-opacity-60">
+                            <div class="w-full">
+                                <span
+                                    class="text-[10px] md:text-xs uppercase tracking-widest text-silver mb-2 block">Category</span>
+                                <h3 class="text-2xl md:text-3xl font-bold mb-4">Casual</h3>
+                                <div
+                                    class="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-500">
+                                    <a href="https://wa.me/967780024407?text=Hello%20Denim,%20I%20am%20interested%20in%20casual%20Collection"
+                                        class="inline-block border border-white px-6 py-2 text-[10px] md:text-xs uppercase tracking-widest hover:bg-white hover:text-black transition">Inquire
+                                        Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Winter 2026 -->
+                    <div class="lookbook-card relative group overflow-hidden cursor-pointer reveal aspect-[4/5] sm:aspect-auto"
+                        style="transition-delay: 200ms;">
+                        <img src="images/formal.jpg" alt="formal Denim" class="w-full h-full md:h-[600px] object-cover">
+                        <div
+                            class="absolute inset-0 bg-black bg-opacity-40 flex items-end p-6 md:p-8 transition-opacity duration-300 group-hover:bg-opacity-60">
+                            <div class="w-full">
+                                <span
+                                    class="text-[10px] md:text-xs uppercase tracking-widest text-silver mb-2 block">Premium</span>
+                                <h3 class="text-2xl md:text-3xl font-bold mb-4">Formal 2026</h3>
+                                <div
+                                    class="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-500">
+                                    <a href="https://wa.me/967780024407?text=Hello%20Denim,%20I%20am%20interested%20in%20formal%202026%20Collection"
+                                        class="inline-block border border-white px-6 py-2 text-[10px] md:text-xs uppercase tracking-widest hover:bg-white hover:text-black transition">Inquire
+                                        Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Isolated Find My Size Modal -->
+                <div id="lb-widget-modal" class="lb-widget-wrapper">
+                    <div id="lb-backdrop-esc" class="absolute inset-0"></div>
+                    <div id="lb-main-widget" class="lb-widget-box rtl">
+                        <div class="lb-widget-form">
+                            <div class="flex justify-between items-center mb-8">
+                                <h4 class="text-[10px] uppercase tracking-[0.3em] font-black text-white/40">تحديد القياس
+                                </h4>
+                                <button id="lb-widget-close"
+                                    class="text-white/20 hover:text-white transition-colors p-2"><svg class="h-6 w-6"
+                                        fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M6 18L18 6M6 6l12 12" />
+                                    </svg></button>
+                            </div>
+                            <div class="lb-input-group">
+                                <label class="lb-input-label">الوزن (كجم)</label>
+                                <input type="number" id="lb-w-input" placeholder="مثال: 75" inputmode="decimal"
+                                    class="lb-input">
+                            </div>
+                            <div class="lb-input-group">
+                                <label class="lb-input-label">الطول (سم)</label>
+                                <input type="number" id="lb-h-input" placeholder="مثال: 180" inputmode="decimal"
+                                    class="lb-input">
+                            </div>
+                            <button id="lb-run-calc" class="lb-calc-btn">تحليل المقاس</button>
+                            <div id="lb-loader" class="lb-loading-shimmer"></div>
+                            <div id="lb-final-result" class="lb-result-reveal">
+                                <span class="text-[10px] uppercase tracking-widest text-white/40 block">مقاسك
+                                    المثالي</span>
+                                <span id="lb-size-val" class="lb-size-text">L</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="py-10 md:py-16 bg-black px-6 md:px-12">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-center text-xl font-bold mb-6 uppercase tracking-[0.2em] reveal">Instagram posts</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-2 md:gap-3">
+                <div class="aspect-square bg-dark overflow-hidden reveal group relative">
+                    <img src="images/insta1.jpg"
+                        class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700 ease-out"
+                        alt="Instagram Post 1" loading="lazy">
+                </div>
+                <div class="aspect-square bg-dark overflow-hidden reveal group relative"
+                    style="transition-delay: 100ms;">
+                    <img src="images/insta2.jpg"
+                        class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700 ease-out"
+                        alt="Instagram Post 2" loading="lazy">
+                </div>
+                <div class="aspect-square bg-dark overflow-hidden reveal group relative"
+                    style="transition-delay: 200ms;">
+                    <img src="images/insta3.jpg"
+                        class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700 ease-out"
+                        alt="Instagram Post 3" loading="lazy">
+                </div>
+                <div class="aspect-square bg-dark overflow-hidden reveal group relative"
+                    style="transition-delay: 300ms;">
+                    <img src="images/insta4.jpg"
+                        class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700 ease-out"
+                        alt="Instagram Post 4" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="py-10 md:py-16 bg-dark px-6 md:px-12">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-8 md:gap-10 items-center">
+            <div class="md:w-1/2 reveal text-center md:text-left">
+                <h2 class="text-3xl font-bold mb-4 rtl">Store Location | عدن</h2>
+                <p class="text-gray-400 mb-6 rtl text-sm">
+                    Experience the ultimate denim collection in person. Our flagship store in Aden offers a curated
+                    selection of styles.
+                </p>
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-4 rtl">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-silver" fill="none"
+                            viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                        </svg>
+                        <span>Aden, Yemen | عدن، اليمن</span>
+                    </div>
+                    <div class="flex items-center space-x-4 rtl">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-silver" fill="none"
+                            viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                        </svg>
+                        <a href="data:text/vcard;charset=utf-8,BEGIN:VCARD%0AVERSION:3.0%0AFN:Denim%20Aden%0ATEL;TYPE=CELL:+967780024407%0AEND:VCARD"
+                            download="Denim_Aden.vcf"
+                            class="hover:text-silver transition-all border-b border-transparent hover:border-silver">
+                            <span dir="ltr">+967 780 024 407</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-1/2 w-full h-[300px] md:h-[400px] glass overflow-hidden reveal rounded-lg">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125345.9868779!2d44.9142835!3d12.8274!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x161e1bd16e53c445%3A0x7d65609825bcf682!2sAden!5e0!3m2!1sen!2sye!4v1700000000000!5m2!1sen!2sye"
+                    width="100%" height="100%" style="border:0; filter: grayscale(1) invert(0.9);"
+                    loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-black px-6 md:px-12 text-center">
+        <div class="text-2xl font-bold tracking-[0.2em] mb-8">DENIM</div>
+        <div class="flex justify-center space-x-10 mb-10">
+            <!-- Instagram -->
+            <a href="https://instagram.com"
+                class="text-gray-400 hover:text-white transition duration-300 transform hover:scale-110"
+                aria-label="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+                    <path
+                        d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z" />
+                </svg>
+            </a>
+            <!-- Facebook -->
+            <a href="https://facebook.com"
+                class="text-gray-400 hover:text-white transition duration-300 transform hover:scale-110"
+                aria-label="Facebook">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+                    <path
+                        d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z" />
+                </svg>
+            </a>
+            <!-- TikTok -->
+            <a href="https://tiktok.com"
+                class="text-gray-400 hover:text-white transition duration-300 transform hover:scale-110"
+                aria-label="TikTok">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+                    <path
+                        d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3V0Z" />
+                </svg>
+            </a>
+        </div>
+        <p class="text-xs text-gray-500 uppercase tracking-widest">&copy; 2026 DENIM ADEN. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <!-- AI STYLIST ISOLATED OVERLAY -->
+    <div id="ai-stylist-overlay">
+        <div id="stylist-backdrop-esc" class="absolute inset-0"></div>
+        <div class="isolated-stylist-card rtl">
+            <button id="close-ai-stylist"
+                class="absolute top-6 left-6 text-white/20 hover:text-white z-50 transition-colors">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+
+            <!-- Step 1: Occasion -->
+            <div id="stylist-s1" class="stylist-step active">
+                <h4 class="text-[10px] uppercase tracking-[0.3em] font-black text-white/40 mb-1">منسق الملابس الذكي</h4>
+                <h2 class="text-xl font-bold mb-1 tracking-tight uppercase">المناسبة</h2>
+                <p class="text-[10px] uppercase tracking-widest mb-8 text-white/40">إلى أين أنت ذاهب؟</p>
+
+                <div class="occasion-grid">
+                    <div class="occasion-card" data-occ="Formal">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="h-6 w-6">
+                            <path d="M6 3h12l-2 6v12H8V9l-2-6z" />
+                            <path d="M12 3v6" />
+                        </svg>
+                        <span class="text-[10px] uppercase font-bold tracking-widest">رسمي</span>
+                    </div>
+                    <div class="occasion-card" data-occ="Casual">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="h-6 w-6">
+                            <path d="M18 8h1a4 4 0 0 1 0 8h-1" />
+                            <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z" />
+                            <line x1="6" y1="1" x2="6" y2="4" />
+                            <line x1="10" y1="1" x2="10" y2="4" />
+                            <line x1="14" y1="1" x2="14" y2="4" />
+                        </svg>
+                        <span class="text-[10px] uppercase font-bold tracking-widest">كاجوال</span>
+                    </div>
+                    <div class="occasion-card" data-occ="Sport">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="h-6 w-6">
+                            <path d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                        <span class="text-[10px] uppercase font-bold tracking-widest">رياضي</span>
+                    </div>
+                    <div class="occasion-card" data-occ="Evening">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="h-6 w-6">
+                            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                        </svg>
+                        <span class="text-[10px] uppercase font-bold tracking-widest">سهرة / مساء</span>
+                    </div>
+                </div>
+                <button id="next-s1" class="lb-calc-btn opacity-50 pointer-events-none transition-all">متابعة</button>
+            </div>
+
+            <!-- Step 2: Body Profiler -->
+            <div id="stylist-s2" class="stylist-step">
+                <h4 class="text-[10px] uppercase tracking-[0.3em] font-black text-white/40 mb-1">منسق الملابس الذكي</h4>
+                <h2 class="text-xl font-bold mb-1 tracking-tight uppercase">تحديد القياس</h2>
+                <p class="text-[10px] uppercase tracking-widest mb-8 text-white/40">دقة تامة لمقاس مثالي</p>
+                <div class="space-y-8">
+                    <div class="lb-input-group">
+                        <div class="flex justify-between mb-4">
+                            <label class="lb-input-label !mb-0 font-arabic">الوزن</label>
+                            <span id="val-sw" class="font-bold text-white text-sm">75kg</span>
+                        </div>
+                        <input type="range" id="input-sw" min="30" max="150" value="75"
+                            class="w-full h-1 bg-white/10 rounded-lg appearance-none cursor-pointer accent-white">
+                    </div>
+                    <div class="lb-input-group">
+                        <div class="flex justify-between mb-4">
+                            <label class="lb-input-label !mb-0 font-arabic">الطول</label>
+                            <span id="val-sh" class="font-bold text-white text-sm">180cm</span>
+                        </div>
+                        <input type="range" id="input-sh" min="100" max="210" value="180"
+                            class="w-full h-1 bg-white/10 rounded-lg appearance-none cursor-pointer accent-white">
+                    </div>
+                    <button id="next-s2" class="lb-calc-btn mt-4">متابعة</button>
+                </div>
+            </div>
+
+            <!-- Step 3: Aesthetic -->
+            <div id="stylist-s3" class="stylist-step">
+                <h4 class="text-[10px] uppercase tracking-[0.3em] font-black text-white/40 mb-1">منسق الملابس الذكي</h4>
+                <h2 class="text-xl font-bold mb-1 tracking-tight uppercase">أسلوبك الخاص</h2>
+                <p class="text-[10px] uppercase tracking-widest mb-8 text-white/40">لغة الأناقة</p>
+                <div class="space-y-3">
+                    <button
+                        class="style-choice-btn w-full p-5 border border-white/10 rounded-xl text-right hover:bg-white hover:text-black transition-all font-bold text-xs uppercase tracking-widest font-arabic"
+                        data-style="Minimalist">بسيط</button>
+                    <button
+                        class="style-choice-btn w-full p-5 border border-white/10 rounded-xl text-right hover:bg-white hover:text-black transition-all font-bold text-xs uppercase tracking-widest font-arabic"
+                        data-style="Bold Colors">ألوان جريئة</button>
+                    <button
+                        class="style-choice-btn w-full p-5 border border-white/10 rounded-xl text-right hover:bg-white hover:text-black transition-all font-bold text-xs uppercase tracking-widest font-arabic"
+                        data-style="Patterned">منقوش</button>
+                </div>
+            </div>
+
+            <!-- Step 4: Perfect Look -->
+            <div id="stylist-s4" class="stylist-step">
+                <h4 class="text-[10px] uppercase tracking-[0.3em] font-black text-white/40 mb-1">منسق الملابس الذكي</h4>
+                <h2 class="text-xl font-bold mb-1 tracking-tight uppercase">المظهر المثالي</h2>
+                <p class="text-[10px] uppercase tracking-widest mb-8 text-white/40">توصية الذكاء الاصطناعي</p>
+                <div class="bg-white/5 border border-white/10 p-8 rounded-2xl mb-8">
+                    <div class="text-[10px] uppercase tracking-widest text-white/40 mb-2">المقاس الموصى به</div>
+                    <div id="res-size" class="text-4xl font-black mb-6 text-white">L</div>
+                    <div class="h-px bg-white/10 mb-6"></div>
+                    <div class="text-[10px] uppercase tracking-widest text-white/40 mb-2">الزي المقترح</div>
+                    <div id="res-outfit"
+                        class="text-base font-bold text-white/90 leading-relaxed uppercase tracking-wide">Premium White
+                        Tee + Indigo Slim Denim</div>
+                </div>
+                <a id="stylist-wa-link" href="#"
+                    class="block w-full text-center bg-[#25D366] text-white py-5 rounded-xl font-black shadow-lg hover:animate-pulse transition-all uppercase text-[10px] tracking-[0.2em]">استشارة
+                    عبر واتساب</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal:not(.active)");
+            reveals.forEach(el => {
+                var windowHeight = window.innerHeight;
+                var elementTop = el.getBoundingClientRect().top;
+                if (elementTop < windowHeight - 100) el.classList.add("active");
+            });
+        }
+        window.addEventListener("scroll", reveal);
+        window.addEventListener('load', reveal);
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const widget = document.getElementById('lb-main-widget');
+            const backdrop = document.getElementById('lb-backdrop');
+            const closeBtn = document.getElementById('lb-widget-close');
+            const rulerBtn = document.getElementById('open-size-ruler');
+            const stylistBtn = document.getElementById('open-ai-sparkles');
+            const stylistOverlay = document.getElementById('ai-stylist-overlay');
+            const closeStylist = document.getElementById('close-ai-stylist');
+            const wInput = document.getElementById('lb-w-input');
+            const hInput = document.getElementById('lb-h-input');
+
+            const sizeModal = document.getElementById('lb-widget-modal');
+            const sizeBackdropEsc = document.getElementById('lb-backdrop-esc');
+
+            const toggleSizeModal = (show) => {
+                if (show) sizeModal.classList.add('active');
+                else sizeModal.classList.remove('active');
+            };
+
+            rulerBtn.onclick = () => toggleSizeModal(true);
+            closeBtn.onclick = (e) => { e.stopPropagation(); toggleSizeModal(false); };
+            sizeBackdropEsc.onclick = () => toggleSizeModal(false);
+
+            let stylistData = { occasion: '', weight: 75, height: 180, style: '' };
+
+            const showStep = (step) => {
+                document.querySelectorAll('.stylist-step').forEach(s => s.classList.remove('active'));
+                document.getElementById(`stylist-s${step}`).classList.add('active');
+            };
+
+            stylistBtn.onclick = () => {
+                stylistData = { occasion: '', weight: 75, height: 180, style: '' };
+                showStep(1);
+                stylistOverlay.classList.add('active');
+            };
+            closeStylist.onclick = () => stylistOverlay.classList.remove('active');
+            document.getElementById('stylist-backdrop-esc').onclick = () => stylistOverlay.classList.remove('active');
+
+            // Step 1: Occasion Selection
+            const occCards = document.querySelectorAll('.occasion-card');
+            const nextS1 = document.getElementById('next-s1');
+
+            occCards.forEach(card => {
+                card.onclick = () => {
+                    occCards.forEach(c => c.classList.remove('selected'));
+                    card.classList.add('selected');
+                    stylistData.occasion = card.dataset.occ;
+                    nextS1.classList.remove('opacity-50', 'pointer-events-none');
+                };
+            });
+
+            nextS1.onclick = () => showStep(2);
+
+            // Step 2: Measurements
+            const swInput = document.getElementById('input-sw');
+            const shInput = document.getElementById('input-sh');
+            const swVal = document.getElementById('val-sw');
+            const shVal = document.getElementById('val-sh');
+
+            swInput.oninput = () => { stylistData.weight = swInput.value; swVal.textContent = `${swInput.value}kg`; };
+            shInput.oninput = () => { stylistData.height = shInput.value; shVal.textContent = `${shInput.value}cm`; };
+
+            document.getElementById('next-s2').onclick = () => showStep(3);
+
+            // Step 3: Style
+            document.querySelectorAll('.style-choice-btn').forEach(btn => {
+                btn.onclick = () => {
+                    stylistData.style = btn.dataset.style;
+                    processFinalRecommendation();
+                };
+            });
+
+            const processFinalRecommendation = () => {
+                const w = stylistData.weight;
+                const h = stylistData.height;
+                const occ = stylistData.occasion;
+                const style = stylistData.style;
+
+                // Size Mapping Logic
+                let size = '';
+                if (w < 45) size = 'XS';
+                else if (w < 60) size = (h > 175) ? 'S-Long' : 'S/M';
+                else if (w < 85) size = (h > 185) ? 'L-Tall' : 'L';
+                else if (w < 110) size = 'XL/2XL';
+                else if (w < 140) size = '3XL/4XL';
+                else size = '5XL to 8XL';
+
+                // Outfit Mapping Logic
+                const outfits = {
+                    'Formal': { 'Minimalist': 'Classic Tuxedo Shirt + Slim Indigo Denim', 'Bold Colors': 'Electric Blue Blazer + Dark Wash Straight Denim', 'Patterned': 'Checkered Vest + Raw Denim Trousers' },
+                    'Casual': { 'Minimalist': 'Premium White Tee + Light Blue Relaxed Denim', 'Bold Colors': 'Sunset Orange Hoodie + Distressed Grey Denim', 'Patterned': 'Striped Polo + Vintage Wash Straight Cut' },
+                    'Sport': { 'Minimalist': 'Performance Micro-Fiber Tee + Stretch Active Denim', 'Bold Colors': 'Neon Trim Jersey + Athletic Tapered Denim', 'Patterned': 'Camo Utility Vest + Cargo Denim' },
+                    'Evening': { 'Minimalist': 'Midnight Black Silk Shirt + Jet Black Skinny Denim', 'Bold Colors': 'Burgundy Velvet Jacket + Washed Black Denim', 'Patterned': 'Leopard Accent Shirt + Biker Detail Denim' }
+                };
+
+                const suggestion = outfits[occ][style] || "أساسيات الدينيم الفاخرة";
+
+                document.getElementById('res-size').textContent = size;
+                document.getElementById('res-outfit').textContent = suggestion;
+
+                const waMsg = `مرحباً Denim Yemen، لقد استخدمت منسق الملابس الذكي!\n\nالمناسبة: ${occ}\nبيانات الجسم: ${h}سم / ${w}كجم\nنمط الأناقة: ${style}\n\nالمقاس الموصى به: ${size}\nالزي المقترح: ${suggestion}\n\nهل هذا متوفر في المتجر؟`;
+                document.getElementById('stylist-wa-link').href = `https://wa.me/967780024407?text=${encodeURIComponent(waMsg)}`;
+                showStep(4);
+            };
+
+            const calcBtn = document.getElementById('lb-run-calc');
+            const resultArea = document.getElementById('lb-final-result');
+            const sizeValue = document.getElementById('lb-size-val');
+            const loader = document.getElementById('lb-loader');
+
+            calcBtn.onclick = () => {
+                const w = parseFloat(wInput.value);
+                const h = parseFloat(hInput.value);
+                if (isNaN(w) || isNaN(h)) return;
+                resultArea.classList.remove('active');
+                loader.style.display = 'block';
+                setTimeout(() => {
+                    let s = (w <= 60) ? 'S/M' : (w <= 85) ? 'L' : 'XL+';
+                    loader.style.display = 'none';
+                    sizeValue.textContent = s;
+                    resultArea.classList.add('active');
+                }, 800);
+            };
+        });
+    </script>
+</body>
+
+</html>
